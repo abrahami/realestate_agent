@@ -13,9 +13,11 @@ def process_customer(customer_id: str) -> str:
 
 @flow
 def main() -> list[str]:
+    print("Starting the customer processing flow...")
     customer_ids = get_customer_ids()
     # Map the process_customer task across all customer IDs
     results = process_customer.map(customer_ids)
+    print("Customer processing flow completed.")
     return results
 
 
