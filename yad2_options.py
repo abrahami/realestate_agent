@@ -1,0 +1,46 @@
+PROPERTY_TYPES = {
+    "apartment": 1,
+    "garden_apartment": 3,
+    "penthouse": 6,
+    "duplex": 7,
+    "vacation_home": 25,
+    "basement": 49,
+    "triplex": 51,
+    "housing_unit": 11,
+    "studio_loft": 4,
+    "private_house": 5,
+    "semi_detached": 39,
+    "agricultural_farm": 32,
+    "auxiliary_farm": 55,
+    "lot": 33,
+    "protected_housing": 61,
+    "residential_building": 44,
+    "storage": 45,
+    "parking": 30,
+    "group_purchase": 50,
+    "other": 41,
+}
+
+PROPERTY_FEATURES = {
+    "parking": "parking",
+    "elevator": "elevator",
+    "balcony": "balcony",
+    "air_conditioner": "airConditioner",
+    "bars": "bars",
+    "accessibility": "accessibility",
+    "renovated": "renovated",
+    "furnished": "furniture",
+    "shelter": "shelter",
+    "exclusive": "assetExclusive",
+    "building_shelter": "buildingShelter",
+    "floor_shelter": "floorShelter",
+    "warehouse": "warehouse",
+}
+
+PROPERTY_CONDITIONS = {
+    "new_from_contractor": 1,
+    "new": 6,
+    "refurbished": 2,
+    "saved_mode": 3,
+    "needs_renovation": 5,
+}

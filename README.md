@@ -3,14 +3,24 @@ A project to create an agent that crawls real-estate ads, record them and update
 
 ## Fetch Yad2 listings
 
-Set the search filters in `yad2_config.json`, then run the Prefect flow from the project directory:
+Set the search filters in `yad2_config.json`, then run the main flow from the project
+directory:
 
 ```powershell
-python 03_fetch_yad2.py
+python main.py
 ```
 
+`03_input_validation.py` checks JSON fields and types, then uses Yad2's location suggestions
+to resolve the configured city/neighborhood. It does not fetch listing pages. The
+main flow runs the validation flow first and starts `04_fetch_yad2.py` only if validation
+passes. Run `python 03_input_validation.py` separately when you want to test the
+config/location without fetching listings. `04_fetch_yad2.py` contains the fetch subflow
+and is invoked by `main.py`.
+
 The flow reads its search filters, page limit, browser mode, and output file from the JSON
-config. In addition to location, room and price ranges, it supports:
+config. `location` must use Hebrew and can be a city or a comma-separated city and
+neighborhood, such as `"כפר סבא, שכונת הפרחים"`; validation matches this against Yad2's
+suggestion format. In addition to location, room and price ranges, it supports:
 
 - `property_types`: `apartment`, `garden_apartment`, `penthouse`, `duplex`,
   `vacation_home`, `basement`, `triplex`, `housing_unit`, `studio_loft`, `private_house`,

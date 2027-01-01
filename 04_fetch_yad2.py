@@ -9,218 +9,12 @@ from urllib.parse import parse_qsl, urlencode, urldefrag, urljoin, urlsplit, url
 from prefect import flow, task
 from prefect.logging import get_run_logger
 from playwright.sync_api import sync_playwright
+from yad2_options import PROPERTY_CONDITIONS, PROPERTY_FEATURES, PROPERTY_TYPES
 
 
 LISTING_LINK_SELECTOR = 'a[href*="/realestate/item/"]'
 NEXT_PAGE_SELECTOR = 'a[aria-label="עמוד הבא"]'
-YAD2_FOR_SALE_URL = "https://www.yad2.co.il/realestate/forsale"
-ROOM_CHOICES = (1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6)
-CONFIG_FILE = Path(__file__).resolve().with_name("yad2_config.json")
-
-PROPERTY_TYPES = {
-    "apartment": 1,
-    "garden_apartment": 3,
-    "penthouse": 6,
-    "duplex": 7,
-    "vacation_home": 25,
-    "basement": 49,
-    "triplex": 51,
-    "housing_unit": 11,
-    "studio_loft": 4,
-    "private_house": 5,
-    "semi_detached": 39,
-    "agricultural_farm": 32,
-    "auxiliary_farm": 55,
-    "lot": 33,
-    "protected_housing": 61,
-    "residential_building": 44,
-    "storage": 45,
-    "parking": 30,
-    "group_purchase": 50,
-    "other": 41,
-}
-
-PROPERTY_FEATURES = {
-    "parking": "parking",
-    "elevator": "elevator",
-    "balcony": "balcony",
-    "air_conditioner": "airConditioner",
-    "bars": "bars",
-    "accessibility": "accessibility",
-    "renovated": "renovated",
-    "furnished": "furniture",
-    "shelter": "shelter",
-    "exclusive": "assetExclusive",
-    "building_shelter": "buildingShelter",
-    "floor_shelter": "floorShelter",
-    "warehouse": "warehouse",
-}
-
-PROPERTY_CONDITIONS = {
-    "new_from_contractor": 1,
-    "new": 6,
-    "refurbished": 2,
-    "saved_mode": 3,
-    "needs_renovation": 5,
-}
-
-CONFIG_DEFAULTS: dict[str, Any] = {
-    "min_rooms": None,
-    "max_rooms": None,
-    "min_price": None,
-    "max_price": None,
-    "property_types": [],
-    "min_floor": None,
-    "max_floor": None,
-    "min_area_sqm": None,
-    "max_area_sqm": None,
-    "min_built_area_sqm": None,
-    "max_built_area_sqm": None,
-    "features": [],
-    "conditions": [],
-    "construction_statuses": [],
-    "with_image": False,
-    "settlements_only": False,
-    "with_price": False,
-    "price_dropped": False,
-    "has_3d_tour": False,
-    "entry_date": None,
-    "available_now": False,
-    "free_text": None,
-    "max_pages": None,
-    "headless": False,
-}
-
-CONFIG_KEYS = set(CONFIG_DEFAULTS) | {
-    "location",
-    "output_file",
-}
-
-
-def _load_config(path: Path) -> dict[str, Any]:
-    with path.open(encoding="utf-8") as config_file:
-        config = json.load(config_file)
-
-    if not isinstance(config, dict):
-        raise ValueError("The config file must contain a JSON object.")
-
-    unknown_keys = set(config) - CONFIG_KEYS
-    if unknown_keys:
-        raise ValueError(f"Unknown config setting(s): {', '.join(sorted(unknown_keys))}")
-
-    required_keys = {"location", "output_file"}
-    missing_keys = required_keys - set(config)
-    if missing_keys:
-        raise ValueError(f"Missing required config setting(s): {', '.join(sorted(missing_keys))}")
-
-    config = {**CONFIG_DEFAULTS, **config}
-    location = config["location"]
-    if not isinstance(location, str) or not location.strip():
-        raise ValueError("'location' must be a non-empty string.")
-
-    output_file = config["output_file"]
-    if not isinstance(output_file, str) or not output_file.strip():
-        raise ValueError("'output_file' must be a non-empty path string.")
-
-    for key in ("min_rooms", "max_rooms"):
-        value = config.get(key)
-        if value is not None and (
-            isinstance(value, bool) or not isinstance(value, (int, float))
-        ):
-            raise ValueError(f"'{key}' must be a number or null.")
-
-    for key in (
-        "min_price",
-        "max_price",
-        "min_area_sqm",
-        "max_area_sqm",
-        "min_built_area_sqm",
-        "max_built_area_sqm",
-        "min_floor",
-        "max_floor",
-    ):
-        value = config.get(key)
-        if value is not None and (isinstance(value, bool) or not isinstance(value, int)):
-            raise ValueError(f"'{key}' must be an integer or null.")
-        if value is not None and value < 0:
-            raise ValueError(f"'{key}' cannot be negative.")
-
-    max_pages = config.get("max_pages")
-    if max_pages is not None and (
-        isinstance(max_pages, bool) or not isinstance(max_pages, int) or max_pages < 1
-    ):
-        raise ValueError("'max_pages' must be a positive integer or null.")
-
-    for key in (
-        "headless",
-        "with_image",
-        "settlements_only",
-        "with_price",
-        "price_dropped",
-        "has_3d_tour",
-        "available_now",
-    ):
-        if not isinstance(config[key], bool):
-            raise ValueError(f"'{key}' must be true or false.")
-
-    for key, allowed_values in (
-        ("property_types", PROPERTY_TYPES),
-        ("features", PROPERTY_FEATURES),
-        ("conditions", PROPERTY_CONDITIONS),
-    ):
-        values = config[key]
-        if not isinstance(values, list) or not all(
-            isinstance(value, str) and value in allowed_values for value in values
-        ):
-            raise ValueError(
-                f"'{key}' must be a list of supported values: "
-                f"{', '.join(allowed_values)}."
-            )
-
-    statuses = config["construction_statuses"]
-    if not isinstance(statuses, list) or any(
-        isinstance(status, bool) or not isinstance(status, int) or status not in (1, 2, 3, 4)
-        for status in statuses
-    ):
-        raise ValueError("'construction_statuses' must be a list of integers from 1 to 4.")
-
-    free_text = config["free_text"]
-    if free_text is not None and not isinstance(free_text, str):
-        raise ValueError("'free_text' must be a string or null.")
-
-    entry_date = config["entry_date"]
-    if entry_date is not None:
-        if not isinstance(entry_date, str):
-            raise ValueError("'entry_date' must be YYYY-MM-DD or null.")
-        try:
-            date.fromisoformat(entry_date)
-        except ValueError as error:
-            raise ValueError("'entry_date' must be a valid YYYY-MM-DD date.") from error
-    if entry_date is not None and config["available_now"]:
-        raise ValueError("'entry_date' and 'available_now' cannot both be set.")
-
-    for lower, upper in (
-        ("min_rooms", "max_rooms"),
-        ("min_price", "max_price"),
-        ("min_area_sqm", "max_area_sqm"),
-        ("min_built_area_sqm", "max_built_area_sqm"),
-        ("min_floor", "max_floor"),
-    ):
-        if config[lower] is not None and config[upper] is not None:
-            if config[lower] > config[upper]:
-                raise ValueError(f"'{lower}' must not exceed '{upper}'.")
-
-    if any(room is not None and room not in ROOM_CHOICES for room in (
-        config["min_rooms"],
-        config["max_rooms"],
-    )):
-        raise ValueError(f"'min_rooms' and 'max_rooms' must be one of {ROOM_CHOICES}.")
-    if config["max_floor"] is not None and config["max_floor"] > 20:
-        raise ValueError("'max_floor' must be between 0 and 20.")
-    if config["min_floor"] is not None and config["min_floor"] > 20:
-        raise ValueError("'min_floor' must be between 0 and 20.")
-
-    return config
+PROJECT_DIR = Path(__file__).resolve().parent
 
 
 def _clean_lines(text: str) -> list[str]:
@@ -241,52 +35,6 @@ def _check_for_block(page: Any) -> None:
         raise RuntimeError(
             "Yad2 presented a CAPTCHA or bot check. The scraper will not attempt to bypass it."
         )
-
-
-def _select_location(page: Any, location: str) -> str:
-    page.goto(YAD2_FOR_SALE_URL, wait_until="domcontentloaded", timeout=60_000)
-    _check_for_block(page)
-
-    search_trigger = page.locator('[data-testid="searchbar-input"]')
-    if not search_trigger.count():
-        raise RuntimeError("Could not find Yad2's location search control.")
-    search_trigger.first.click(force=True)
-
-    search_input = page.locator('[data-testid="lobby-input"]')
-    search_input.wait_for(state="visible", timeout=15_000)
-    search_input.fill(location)
-
-    options = page.locator('[role="option"]:visible')
-    options.first.wait_for(state="visible", timeout=15_000)
-    option_texts = options.evaluate_all(
-        "items => items.map(item => item.innerText.trim().replace(/\\s+/g, ' '))"
-    )
-    normalized_location = re.sub(r"\s+", " ", location).strip().casefold()
-    match_index = next(
-        (
-            index
-            for index, option_text in enumerate(option_texts)
-            if option_text.casefold() == normalized_location
-        ),
-        None,
-    )
-    if match_index is None:
-        suggestions = ", ".join(option_texts[:10])
-        raise ValueError(
-            f"Yad2 did not offer an exact location match for {location!r}. "
-            f"Suggestions: {suggestions}"
-        )
-
-    options.nth(match_index).click()
-    page.wait_for_function(
-        "() => location.pathname !== '/realestate/forsale' || location.search.length > 0",
-        timeout=15_000,
-    )
-    _check_for_block(page)
-    search_url = page.url
-    if search_url.rstrip("/") == YAD2_FOR_SALE_URL:
-        raise RuntimeError("Yad2 did not navigate to results for the selected location.")
-    return search_url
 
 
 def _build_search_url(location_url: str, config: dict[str, Any]) -> str:
@@ -453,7 +201,7 @@ def _read_page(page: Any, url: str) -> list[dict[str, Any]]:
 
 
 @task
-def fetch_yad2_listings(config: dict[str, Any]) -> dict[str, Any]:
+def fetch_yad2_listings(config: dict[str, Any], location_url: str) -> dict[str, Any]:
     """Apply filters and fetch matching listings from Yad2, following its pagination."""
     location = config["location"]
     max_pages = config["max_pages"]
@@ -472,7 +220,6 @@ def fetch_yad2_listings(config: dict[str, Any]) -> dict[str, Any]:
         browser = playwright.chromium.launch(headless=config["headless"])
         page = browser.new_page(locale="he-IL", viewport={"width": 390, "height": 844})
         try:
-            location_url = _select_location(page, location)
             search_url = _build_search_url(location_url, config)
             page_url = search_url
             while page_url and page_url not in visited_pages:
@@ -520,7 +267,7 @@ def save_results(result: dict[str, Any], output_file: str) -> None:
     """Write the fetched listings to the configured JSON output file."""
     output_path = Path(output_file)
     if not output_path.is_absolute():
-        output_path = CONFIG_FILE.parent / output_path
+        output_path = PROJECT_DIR / output_path
     output_path.write_text(
         json.dumps(result, ensure_ascii=False, indent=2),
         encoding="utf-8",
@@ -533,13 +280,8 @@ def save_results(result: dict[str, Any], output_file: str) -> None:
 
 
 @flow(name="fetch-yad2-listings")
-def main() -> dict[str, Any]:
-    """Load search settings from JSON, fetch Yad2 listings, and save the results."""
-    config = _load_config(CONFIG_FILE)
-    result = fetch_yad2_listings(config)
+def fetch_yad2_flow(config: dict[str, Any], location_url: str) -> dict[str, Any]:
+    """Fetch and save listings after receiving validated configuration and location."""
+    result = fetch_yad2_listings(config, location_url)
     save_results(result, config["output_file"])
     return result
-
-
-if __name__ == "__main__":
-    main()

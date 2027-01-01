@@ -1,6 +1,6 @@
 {
-  "crawled_at": "2026-12-31T10:01:33.711549+00:00",
-  "search_url": "https://www.yad2.co.il/realestate/forsale/center-and-sharon?area=42&city=6900&minRooms=5&maxRooms=6&minPrice=2500000&maxPrice=3000000",
+  "crawled_at": "2027-01-01T16:36:02.198810+00:00",
+  "search_url": "https://www.yad2.co.il/realestate/forsale/center-and-sharon?area=42&city=6900&neighborhood=1295&minRooms=5&maxRooms=6&minPrice=2500000&maxPrice=3000000",
   "filters": {
     "min_rooms": 5,
     "max_rooms": 6,
@@ -24,57 +24,45 @@
     "entry_date": null,
     "available_now": false,
     "free_text": null,
-    "location": "כפר סבא"
+    "location": "כפר סבא, שכונת הפרחים"
   },
   "pages_fetched": 2,
-  "listing_count": 76,
+  "listing_count": 29,
   "listings": [
     {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/pewan6rh",
-      "price_ils": 2700000,
-      "address": "הפרחים",
+      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/zwqwy5gk",
+      "price_ils": 2600000,
+      "address": "חבצלת השרון",
       "rooms": 5.0,
-      "floor": "קומה 4",
-      "area_sqm": 123,
-      "description": "יהלום נדל\"ן ₪ 2,700,000 הפרחים דירה, הפרחים, כפר סבא 5 חדרים • קומה 4 • 123 מ״ר",
+      "floor": "קומה 3",
+      "area_sqm": 120,
+      "description": "דאבל או נדלן ₪ 2,600,000 חבצלת השרון דירה, הפרחים, כפר סבא 5 חדרים • קומה 3 • 120 מ״ר",
       "images": [
-        "https://img.yad2.co.il/Pic/202512/23/2_5/o/y2_3_1G9z7wXKgC_20251223.jpg"
+        "https://img.yad2.co.il/Pic/202607/15/2_5/o/y2_1pa_010583_20260715111755.jpeg"
       ]
     },
     {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/hvzt1g7g",
-      "price_ils": 2999000,
-      "address": "פועלים א",
+      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/w7u32ki8",
+      "price_ils": 2990000,
+      "address": "השרון",
       "rooms": 5.0,
+      "floor": "קומה 5",
+      "area_sqm": 121,
+      "description": "יהלום נדל\"ן ₪ 2,990,000 השרון דירה, הפרחים, כפר סבא 5 חדרים • קומה 5 • 121 מ״ר",
+      "images": [
+        "https://img.yad2.co.il/Pic/202611/10/2_5/o/y2_1pa_010968_20261110130359.jpeg"
+      ]
+    },
+    {
+      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/cgg3wo4b",
+      "price_ils": 3350000,
+      "address": "כפר סבא הצעירה",
+      "rooms": 4.0,
       "floor": "קומה 1",
-      "area_sqm": 124,
-      "description": "שחר נכסים ₪ 2,999,000 פועלים א דירה, פועלים א, כפר סבא 5 חדרים • קומה 1 • 124 מ״ר",
+      "area_sqm": 130,
+      "description": "₪ 3,350,000 כפר סבא הצעירה דירת גן, כפר סבא הצעירה, כפר סבא 4 חדרים • קומה 1 • 130 מ״ר נכס דומה לנכס שחיפשת, שווה בדיקה",
       "images": [
-        "https://img.yad2.co.il/Pic/202511/12/2_5/o/y2_11_NM9yFoP7b_999755_20251112.jpg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/walghacf",
-      "price_ils": 2790000,
-      "address": "שיכוני מזרחי",
-      "rooms": 5.0,
-      "floor": "קומה 2",
-      "area_sqm": 126,
-      "description": "אמרלד נכסים - EMERALD REAL ESTATE ₪ 2,790,000 שיכוני מזרחי דירה, שיכוני מזרחי, כפר סבא 5 חדרים • קומה 2 • 126 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202507/01/2_5/o/y2_1pa_010090_20250701171811.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/6ug7ucx3",
-      "price_ils": 2740000,
-      "address": "הגליל",
-      "rooms": 5.0,
-      "floor": "קומה 6",
-      "area_sqm": 138,
-      "description": "HOUSEAZ ₪ 2,740,000 הגליל דירה, מרכז, כפר סבא 5 חדרים • קומה 6 • 138 מ״ר חניהבהזדמנות",
-      "images": [
-        "https://img.yad2.co.il/Pic/202606/24/2_5/o/y2_1pa_010376_20260624161857.jpeg"
+        "https://img.yad2.co.il/Pic/202611/12/2_5/o/y2_7pa_010867_20261112095807.jpeg"
       ]
     },
     {
@@ -90,30 +78,6 @@
       ]
     },
     {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/qmqgexyp",
-      "price_ils": 2690000,
-      "address": "פשוש",
-      "rooms": 6.0,
-      "floor": "קומה 2",
-      "area_sqm": 137,
-      "description": "ירד ב-60,000 ₪ בלעדי נדל\"ן רשפים גרופ ₪ 2,690,000 פשוש דופלקס, גני השרון, כפר סבא 6 חדרים • קומה 2 • 137 מ״ר חניהבהזדמנות",
-      "images": [
-        "https://img.yad2.co.il/Pic/202610/19/2_5/o/y2_1_bze6yp6LuK_20261019.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/1b48ru9o",
-      "price_ils": 2550000,
-      "address": "גלבוע 6",
-      "rooms": 5.0,
-      "floor": "קומה 2",
-      "area_sqm": 120,
-      "description": "חדש ₪ 2,550,000 גלבוע 6 דירה, מרכז, כפר סבא 5 חדרים • קומה 2 • 120 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202612/22/2_1/o/y2_1pa_010779_20261222200950.jpeg"
-      ]
-    },
-    {
       "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/auc7nl0i",
       "price_ils": 2980000,
       "address": "דירה",
@@ -123,30 +87,6 @@
       "description": "ירד ב-210,000 ₪ אבי סופר ₪ 2,980,000 דירה דירה, כפר סבא 5 חדרים • קומה 2 • 136 מ״ר",
       "images": [
         "https://img.yad2.co.il/Pic/202609/03/2_5/o/y2_1pa_010317_20260903104046.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/a0vvqcxe",
-      "price_ils": 2990000,
-      "address": "ביאליק 2",
-      "rooms": 5.0,
-      "floor": "קומה 2",
-      "area_sqm": 126,
-      "description": "₪ 2,990,000 ביאליק 2 דירה, ארלוזורוב, כפר סבא 5 חדרים • קומה 2 • 126 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202610/24/2_1/o/y2_1pa_010760_20261024163258.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/j9lv8u5o",
-      "price_ils": 2750000,
-      "address": "נתן אלתרמן",
-      "rooms": 5.0,
-      "floor": "קומה 3",
-      "area_sqm": 121,
-      "description": "שחר נכסים ₪ 2,750,000 נתן אלתרמן דירה, מרכז, כפר סבא 5 חדרים • קומה 3 • 121 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202404/01/2_5/o/y2_2_995655_20240401.JPG"
       ]
     },
     {
@@ -162,39 +102,51 @@
       ]
     },
     {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/3s3e83zz",
-      "price_ils": 2690000,
-      "address": "ברל כצנלסון 25",
+      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/yt069561",
+      "price_ils": 2650000,
+      "address": "שדרות ששת הימים 51",
+      "rooms": 5.0,
+      "floor": "קומה 3",
+      "area_sqm": 134,
+      "description": "בלעדי קשת נדל\"ן ₪ 2,650,000 שדרות ששת הימים 51 דירה, הפרחים, כפר סבא 5 חדרים • קומה 3 • 134 מ״ר",
+      "images": [
+        "https://img.yad2.co.il/Pic/202611/16/2_5/o/y2_1pa_010486_20261116122900.jpeg"
+      ]
+    },
+    {
+      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/pewan6rh",
+      "price_ils": 2700000,
+      "address": "הפרחים",
       "rooms": 5.0,
       "floor": "קומה 4",
-      "area_sqm": 120,
-      "description": "בלעדי בן גל בוטיק נדלן ₪ 2,690,000 ברל כצנלסון 25 דירה, מעוז, כפר סבא 5 חדרים • קומה 4 • 120 מ״ר",
+      "area_sqm": 123,
+      "description": "יהלום נדל\"ן ₪ 2,700,000 הפרחים דירה, הפרחים, כפר סבא 5 חדרים • קומה 4 • 123 מ״ר",
       "images": [
-        "https://img.yad2.co.il/Pic/202611/23/2_5/o/y2_9pa_010257_20261123191133.jpeg"
+        "https://img.yad2.co.il/Pic/202512/23/2_5/o/y2_3_1G9z7wXKgC_20251223.jpg"
       ]
     },
     {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/mmiuj351",
-      "price_ils": 2890000,
-      "address": "דב הוז 5",
+      "url": "https://www.yad2.co.il/realestate/item/gqm5huuo",
+      "price_ils": 3500000,
+      "address": "אנה פרנק, מרכז, כפר סבא",
       "rooms": 5.0,
-      "floor": "קומה 2",
+      "floor": "קומת קרקע",
       "area_sqm": 138,
-      "description": "שרית נכסים ₪ 2,890,000 דב הוז 5 דירה, מעוז, כפר סבא 5 חדרים • קומה 2 • 138 מ״ר",
+      "description": "3,500,000 ₪ אנה פרנק, מרכז, כפר סבא מחוז מרכז והשרון 5 חדרים • קומת קרקע • 138 מ\"ר",
       "images": [
-        "https://img.yad2.co.il/Pic/202612/23/2_5/o/y2_2pa_010099_20261223074906.jpeg"
+        "https://img.yad2.co.il/Pic/202610/14/2_5/o/y2_1_os8YTUrhMC_20261014.png"
       ]
     },
     {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/td3txz4q",
-      "price_ils": 2990000,
-      "address": "אימבר",
+      "url": "https://www.yad2.co.il/realestate/item/es4uo5v0",
+      "price_ils": 3350000,
+      "address": "הגפן, גבעת אשכול, כפר סבא",
       "rooms": 5.0,
-      "floor": "קומה 1",
-      "area_sqm": 124,
-      "description": "שחר נכסים ₪ 2,990,000 אימבר דירה, פועלים א, כפר סבא 5 חדרים • קומה 1 • 124 מ״ר",
+      "floor": "קומה 7",
+      "area_sqm": 169,
+      "description": "3,350,000 ₪ הגפן, גבעת אשכול, כפר סבא מחוז מרכז והשרון 5 חדרים • קומה 7 • 169 מ\"ר",
       "images": [
-        "https://img.yad2.co.il/Pic/202512/22/2_5/o/y2_8_wB8Usl_jkz_20251222.jpg"
+        "https://img.yad2.co.il/Pic/202607/07/2_5/o/y2_1pa_010144_20260707132342.jpeg"
       ]
     },
     {
@@ -210,6 +162,30 @@
       ]
     },
     {
+      "url": "https://www.yad2.co.il/realestate/item/u6solozn",
+      "price_ils": 5250000,
+      "address": "סוקולוב, כפר סבא",
+      "rooms": 5.0,
+      "floor": "קומה 8",
+      "area_sqm": 165,
+      "description": "5,250,000 ₪ סוקולוב, כפר סבא מחוז מרכז והשרון 5 חדרים • קומה 8 • 165 מ\"ר",
+      "images": [
+        "https://img.yad2.co.il/Pic/202509/21/2_5/o/y2_1pa_010149_20250921122235.jpeg"
+      ]
+    },
+    {
+      "url": "https://www.yad2.co.il/realestate/item/p8oi1a3o",
+      "price_ils": 3190000,
+      "address": "הגליל 7, מרכז, כפר סבא",
+      "rooms": 5.0,
+      "floor": "קומה 5",
+      "area_sqm": 154,
+      "description": "3,190,000 ₪ הגליל 7, מרכז, כפר סבא מחוז מרכז והשרון 5 חדרים • קומה 5 • 154 מ\"ר",
+      "images": [
+        "https://img.yad2.co.il/Pic/202608/23/2_5/o/y2_1pa_010513_20260823153417.jpeg"
+      ]
+    },
+    {
       "url": "https://www.yad2.co.il/realestate/item/vxix5whi",
       "price_ils": 3400000,
       "address": "הבנים, מרכז, כפר סבא",
@@ -219,18 +195,6 @@
       "description": "3,400,000 ₪ הבנים, מרכז, כפר סבא מחוז מרכז והשרון 5 חדרים • קומה 4 • 130 מ\"ר",
       "images": [
         "https://img.yad2.co.il/Pic/202606/01/2_5/o/y2_1pa_010063_20260601062109.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/ejgqzr0t",
-      "price_ils": 4190000,
-      "address": "זליוונסקי, כפר סבא הירוקה, כפר סבא",
-      "rooms": 5.5,
-      "floor": "קומה 2",
-      "area_sqm": 170,
-      "description": "4,190,000 ₪ זליוונסקי, כפר סבא הירוקה, כפר סבא מחוז מרכז והשרון 5.5 חדרים • קומה 2 • 170 מ\"ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202612/22/2_5/o/y2_11pa_010268_20261222121838.jpeg"
       ]
     },
     {
@@ -246,6 +210,30 @@
       ]
     },
     {
+      "url": "https://www.yad2.co.il/realestate/item/ejgqzr0t",
+      "price_ils": 4190000,
+      "address": "זליוונסקי, כפר סבא הירוקה, כפר סבא",
+      "rooms": 5.5,
+      "floor": "קומה 2",
+      "area_sqm": 170,
+      "description": "4,190,000 ₪ זליוונסקי, כפר סבא הירוקה, כפר סבא מחוז מרכז והשרון 5.5 חדרים • קומה 2 • 170 מ\"ר",
+      "images": [
+        "https://img.yad2.co.il/Pic/202612/22/2_5/o/y2_11pa_010268_20261222121838.jpeg"
+      ]
+    },
+    {
+      "url": "https://www.yad2.co.il/realestate/item/e9cuxkqu",
+      "price_ils": 3390000,
+      "address": "היסמין 11, הפרחים, כפר סבא",
+      "rooms": 5.0,
+      "floor": "קומה 4",
+      "area_sqm": 144,
+      "description": "3,390,000 ₪ היסמין 11, הפרחים, כפר סבא מחוז מרכז והשרון 5 חדרים • קומה 4 • 144 מ\"ר",
+      "images": [
+        "https://img.yad2.co.il/Pic/202601/13/2_5/o/y2_4_YGTzSaas6E_20260113.jpeg"
+      ]
+    },
+    {
       "url": "https://www.yad2.co.il/realestate/item/9x3gn0t1",
       "price_ils": 4090000,
       "address": "כפר סבא הירוקה, כפר סבא",
@@ -255,6 +243,30 @@
       "description": "4,090,000 ₪ כפר סבא הירוקה, כפר סבא מחוז מרכז והשרון 5 חדרים • קומה 5 • 129 מ\"ר",
       "images": [
         "https://img.yad2.co.il/Pic/202611/29/2_5/o/y2_1pa_010791_20261129123111.jpeg"
+      ]
+    },
+    {
+      "url": "https://www.yad2.co.il/realestate/item/aeq3jfdn",
+      "price_ils": 4250000,
+      "address": "הגר\"א, פועלים ד, כפר סבא",
+      "rooms": 5.0,
+      "floor": "קומה 4",
+      "area_sqm": 220,
+      "description": "4,250,000 ₪ הגר\"א, פועלים ד, כפר סבא מחוז מרכז והשרון 5 חדרים • קומה 4 • 220 מ\"ר",
+      "images": [
+        "https://img.yad2.co.il/Pic/202611/09/2_5/o/y2_1pa_010868_20261109221027.jpeg"
+      ]
+    },
+    {
+      "url": "https://www.yad2.co.il/realestate/item/obmxeyp2",
+      "price_ils": 3280000,
+      "address": "פרופ' דינור, צפון, כפר סבא",
+      "rooms": 5.0,
+      "floor": "קומה 3",
+      "area_sqm": 161,
+      "description": "3,280,000 ₪ פרופ' דינור, צפון, כפר סבא מחוז מרכז והשרון 5 חדרים • קומה 3 • 161 מ\"ר",
+      "images": [
+        "https://img.yad2.co.il/Pic/202608/26/2_5/o/y2_13_YrRpDnbfOI_20260826.jpg"
       ]
     },
     {
@@ -294,6 +306,30 @@
       ]
     },
     {
+      "url": "https://www.yad2.co.il/realestate/item/ejhhadxz",
+      "price_ils": 4690000,
+      "address": "משעול הלפיד 8, חלוצים, כפר סבא",
+      "rooms": 5.0,
+      "floor": "קומה 5",
+      "area_sqm": 190,
+      "description": "4,690,000 ₪ משעול הלפיד 8, חלוצים, כפר סבא מחוז מרכז והשרון 5 חדרים • קומה 5 • 190 מ\"ר",
+      "images": [
+        "https://img.yad2.co.il/Pic/202611/22/2_5/o/y2_5pa_010926_20261122093152.jpeg"
+      ]
+    },
+    {
+      "url": "https://www.yad2.co.il/realestate/item/vbub6bab",
+      "price_ils": 3390000,
+      "address": "המייסדים, מרכז, כפר סבא",
+      "rooms": 5.0,
+      "floor": "קומה 3",
+      "area_sqm": 169,
+      "description": "3,390,000 ₪ המייסדים, מרכז, כפר סבא מחוז מרכז והשרון 5 חדרים • קומה 3 • 169 מ\"ר",
+      "images": [
+        "https://img.yad2.co.il/Pic/202610/30/2_5/o/y2_7pa_010949_20261030061649.jpeg"
+      ]
+    },
+    {
       "url": "https://www.yad2.co.il/realestate/item/l2t9dv8u",
       "price_ils": 4280000,
       "address": "הכרמל 75, מרכז, כפר סבא",
@@ -303,6 +339,18 @@
       "description": "4,280,000 ₪ הכרמל 75, מרכז, כפר סבא מחוז מרכז והשרון 5 חדרים • קומה 3 • 146 מ\"ר",
       "images": [
         "https://img.yad2.co.il/Pic/202612/20/2_5/o/y2_1pa_010776_20261220150108.jpeg"
+      ]
+    },
+    {
+      "url": "https://www.yad2.co.il/realestate/item/914w9v6e",
+      "price_ils": 2890000,
+      "address": "הרצל 18, ארלוזורוב, כפר סבא",
+      "rooms": 6.0,
+      "floor": "קומה 5",
+      "area_sqm": 159,
+      "description": "2,890,000 ₪ הרצל 18, ארלוזורוב, כפר סבא מחוז מרכז והשרון 6 חדרים • קומה 5 • 159 מ\"ר",
+      "images": [
+        "https://img.yad2.co.il/Pic/202606/06/2_5/o/y2_9_RdylITIVGX_20260606.jpg"
       ]
     },
     {
@@ -318,627 +366,15 @@
       ]
     },
     {
-      "url": "https://www.yad2.co.il/realestate/item/j8mhfo48",
-      "price_ils": 3990000,
-      "address": "שלמה וחיה אנגל, כפר סבא הירוקה, כפר סבא",
-      "rooms": 5.0,
-      "floor": "קומה 4",
-      "area_sqm": 166,
-      "description": "3,990,000 ₪ שלמה וחיה אנגל, כפר סבא הירוקה, כפר סבא מחוז מרכז והשרון 5 חדרים • קומה 4 • 166 מ\"ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202609/16/2_5/o/y2_3_ZF4SH5x_jn_20260916.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/q7l91dik",
-      "price_ils": 2650000,
-      "address": "ברנר 8, פועלים ב, כפר סבא",
-      "rooms": 5.0,
-      "floor": "קומה 3",
-      "area_sqm": 132,
-      "description": "2,650,000 ₪ ברנר 8, פועלים ב, כפר סבא מחוז מרכז והשרון 5 חדרים • קומה 3 • 132 מ\"ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202612/02/2_5/o/y2_2pa_010751_20261202101348.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/pwfrlu7d",
-      "price_ils": 6090000,
-      "address": "הזמר העברי, כפר סבא",
-      "rooms": 6.0,
-      "floor": "קומת קרקע",
-      "area_sqm": 270,
-      "description": "6,090,000 ₪ הזמר העברי, כפר סבא מחוז מרכז והשרון 6 חדרים • קומת קרקע • 270 מ\"ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202601/14/2_5/o/y2_1pa_010391_20260114161721.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/1wn8fh24",
-      "price_ils": 4690000,
-      "address": "עופרה חזה 8, הזמר העברי, כפר סבא",
-      "rooms": 6.0,
-      "floor": "קומה 6",
-      "area_sqm": 190,
-      "description": "4,690,000 ₪ עופרה חזה 8, הזמר העברי, כפר סבא מחוז מרכז והשרון 6 חדרים • קומה 6 • 190 מ\"ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/23/2_5/o/y2_1pa_010555_20261123150401.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/ygf5czgk",
-      "price_ils": 3090000,
-      "address": "עמק עירון 2, הדרים, הדרים החדשה, כפר סבא",
-      "rooms": 5.0,
-      "floor": "קומה 4",
-      "area_sqm": 125,
-      "description": "3,090,000 ₪ עמק עירון 2, הדרים, הדרים החדשה, כפר סבא מחוז מרכז והשרון 5 חדרים • קומה 4 • 125 מ\"ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202612/15/2_5/o/y2_1pa_010475_20261215134038.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/8t484pw7",
-      "price_ils": 3090000,
-      "address": "שועלי שמשון, ראשונים, כפר סבא",
-      "rooms": 5.0,
-      "floor": "קומה 2",
-      "area_sqm": 136,
-      "description": "3,090,000 ₪ שועלי שמשון, ראשונים, כפר סבא מחוז מרכז והשרון 5 חדרים • קומה 2 • 136 מ\"ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202610/07/2_5/o/y2_6_0oCmEeIb32_20261007.png"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/thj71zrm",
-      "price_ils": 4290000,
-      "address": "יאיר רוזנבלום 28, הזמר העברי, כפר סבא",
-      "rooms": 5.0,
-      "floor": "קומה 4",
-      "area_sqm": 130,
-      "description": "4,290,000 ₪ יאיר רוזנבלום 28, הזמר העברי, כפר סבא מחוז מרכז והשרון 5 חדרים • קומה 4 • 130 מ\"ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202612/16/2_5/o/y2_1pa_010438_20261216120855.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/7oexztfs",
-      "price_ils": 4290000,
-      "address": "קדושי קהיר 8, סביוני הכפר, כפר סבא",
-      "rooms": 5.0,
-      "floor": "קומה 4",
-      "area_sqm": 182,
-      "description": "4,290,000 ₪ קדושי קהיר 8, סביוני הכפר, כפר סבא מחוז מרכז והשרון 5 חדרים • קומה 4 • 182 מ\"ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202604/26/2_5/o/y2_1pa_010097_20260426151019.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/p7d92rqy",
-      "price_ils": 4750000,
-      "address": "הכרמל, שיכוני מזרחי, כפר סבא",
-      "rooms": 5.0,
-      "floor": "קומת קרקע",
-      "area_sqm": 220,
-      "description": "4,750,000 ₪ הכרמל, שיכוני מזרחי, כפר סבא מחוז מרכז והשרון 5 חדרים • קומת קרקע • 220 מ\"ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202612/23/2_5/o/y2_1pa_010110_20261223095435.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/ektvvxhz",
-      "price_ils": 5500000,
-      "address": "שיכוני מזרחי, כפר סבא",
-      "rooms": 5.5,
-      "floor": "קומת קרקע",
-      "area_sqm": 125,
-      "description": "5,500,000 ₪ שיכוני מזרחי, כפר סבא מחוז מרכז והשרון 5.5 חדרים • קומת קרקע • 125 מ\"ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202612/27/2_5/o/y2_2pa_010963_20261227141550.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/q7l91dik",
-      "price_ils": 2650000,
-      "address": "ברנר 8",
-      "rooms": 5.0,
-      "floor": "קומה 3",
-      "area_sqm": 132,
-      "description": "דאבל או נדלן ₪ 2,650,000 ברנר 8 דירה, פועלים ב, כפר סבא 5 חדרים • קומה 3 • 132 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202612/02/2_5/o/y2_2pa_010751_20261202101348.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/nmoze51q",
-      "price_ils": 2950000,
-      "address": "מרכז",
-      "rooms": 5.0,
-      "floor": "קומה 2",
-      "area_sqm": 138,
-      "description": "שחר נכסים ₪ 2,950,000 מרכז דירה, מרכז, כפר סבא 5 חדרים • קומה 2 • 138 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202602/20/2_5/o/y2_11_991806_20260220.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/vgizw5it",
-      "price_ils": 2749000,
-      "address": "דב הוז",
-      "rooms": 5.0,
-      "floor": "קומה 3",
-      "area_sqm": 130,
-      "description": "אמרלד נכסים - EMERALD REAL ESTATE ₪ 2,749,000 דב הוז דירה, למפרט, כפר סבא 5 חדרים • קומה 3 • 130 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202610/26/2_5/o/y2_1pa_010268_20261026164323.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/kks3rvh2",
-      "price_ils": 2990000,
-      "address": "הגליל",
-      "rooms": 5.0,
-      "floor": "קומה 3",
-      "area_sqm": 130,
-      "description": "שחר נכסים ₪ 2,990,000 הגליל דירה, מרכז, כפר סבא 5 חדרים • קומה 3 • 130 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202606/01/2_5/o/y2_8_GgLUg34efy_20260601.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/w9ui1lmc",
-      "price_ils": 2890000,
-      "address": "מרכז",
-      "rooms": 5.0,
-      "floor": "קומה 7",
-      "area_sqm": 133,
-      "description": "שחר נכסים ₪ 2,890,000 מרכז דירה, מרכז, כפר סבא 5 חדרים • קומה 7 • 133 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202604/27/2_5/o/y2_2_LITNI8RiTq_20260427.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/sofvdppe",
-      "price_ils": 2690000,
-      "address": "ויצמן 157",
-      "rooms": 5.0,
-      "floor": "קומה 3",
-      "area_sqm": 141,
-      "description": "אבי אבו יועץ נדלן כ\"ס ₪ 2,690,000 ויצמן 157 דירה, מרכז, כפר סבא 5 חדרים • קומה 3 • 141 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202605/28/2_5/o/y2_1_06965_20260528102030.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/2257h87l",
-      "price_ils": 2550000,
-      "address": "ארלוזורוב",
-      "rooms": 5.0,
-      "floor": "קומה 3",
-      "area_sqm": 148,
-      "description": "שחר נכסים ₪ 2,550,000 ארלוזורוב דירה, ארלוזורוב, כפר סבא 5 חדרים • קומה 3 • 148 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202610/08/2_5/o/y2_1_WqYmvpTtPm_20261008.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/zeh0e96v",
-      "price_ils": 2650000,
-      "address": "ברנר 8",
-      "rooms": 5.0,
-      "floor": "קומה 3",
-      "area_sqm": 132,
-      "description": "דאבל או נדלן ₪ 2,650,000 ברנר 8 דירה, פועלים ב, כפר סבא 5 חדרים • קומה 3 • 132 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202612/01/2_5/o/y2_5pa_010080_20261201093106.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/byd9hifo",
-      "price_ils": 2690000,
-      "address": "אהרונוביץ' 11",
-      "rooms": 5.0,
-      "floor": "קומה 2",
-      "area_sqm": 133,
-      "description": "איריס גבריאל-תיווך ושיווק נדל\"ן ₪ 2,690,000 אהרונוביץ' 11 דירה, פועלים א, כפר סבא 5 חדרים • קומה 2 • 133 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/03/2_5/o/y2_1pa_010151_20261103143308.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/zwqwy5gk",
-      "price_ils": 2600000,
-      "address": "חבצלת השרון",
-      "rooms": 5.0,
-      "floor": "קומה 3",
-      "area_sqm": 120,
-      "description": "דאבל או נדלן ₪ 2,600,000 חבצלת השרון דירה, הפרחים, כפר סבא 5 חדרים • קומה 3 • 120 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202607/15/2_5/o/y2_1pa_010583_20260715111755.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/z0bl7w50",
-      "price_ils": 2890000,
-      "address": "ארלוזורוב",
-      "rooms": 5.0,
-      "floor": "קומה 7",
-      "area_sqm": 133,
-      "description": "שחר נכסים ₪ 2,890,000 ארלוזורוב דירה, ארלוזורוב, כפר סבא 5 חדרים • קומה 7 • 133 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/18/2_5/o/y2_1pa_010771_20261118133433.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/w7u32ki8",
-      "price_ils": 2990000,
-      "address": "השרון",
+      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/p8oi1a3o",
+      "price_ils": 3190000,
+      "address": "הגליל 7",
       "rooms": 5.0,
       "floor": "קומה 5",
-      "area_sqm": 121,
-      "description": "יהלום נדל\"ן ₪ 2,990,000 השרון דירה, הפרחים, כפר סבא 5 חדרים • קומה 5 • 121 מ״ר",
+      "area_sqm": 154,
+      "description": "₪ 3,190,000 הגליל 7 גג/ פנטהאוז, מרכז, כפר סבא 5 חדרים • קומה 5 • 154 מ״ר נכס דומה לנכס שחיפשת, שווה בדיקה",
       "images": [
-        "https://img.yad2.co.il/Pic/202611/10/2_5/o/y2_1pa_010968_20261110130359.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/4jed219d",
-      "price_ils": 2740000,
-      "address": "דירה",
-      "rooms": 5.0,
-      "floor": "קומה 6",
-      "area_sqm": 134,
-      "description": "HOUSEAZ ₪ 2,740,000 דירה דירה, כפר סבא 5 חדרים • קומה 6 • 134 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202606/24/2_5/o/y2_1pa_010017_20260624183919.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/jkintvtr",
-      "price_ils": 3000000,
-      "address": "הבנים",
-      "rooms": 5.0,
-      "floor": "קומה 1",
-      "area_sqm": 125,
-      "description": "שחר נכסים ₪ 3,000,000 הבנים גג/ פנטהאוז, מרכז, כפר סבא 5 חדרים • קומה 1 • 125 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202609/15/2_5/o/y2_1_NsByGjwxLJ_20260915.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/phww7k59",
-      "price_ils": 2990000,
-      "address": "מרכז",
-      "rooms": 5.0,
-      "floor": "קומה 3",
-      "area_sqm": 130,
-      "description": "שחר נכסים ₪ 2,990,000 מרכז דירה, מרכז, כפר סבא 5 חדרים • קומה 3 • 130 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202606/01/2_5/o/y2_11_C73ir1SN83_20260601.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/y6hkbmwl",
-      "price_ils": 2750000,
-      "address": "עפרוני",
-      "rooms": 5.0,
-      "floor": "קומה 2",
-      "area_sqm": 130,
-      "description": "ריל קפיטל ₪ 2,750,000 עפרוני דופלקס, גני השרון, כפר סבא 5 חדרים • קומה 2 • 130 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/02/2_5/o/y2_1pa_010519_20261102131208.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/bf4imccu",
-      "price_ils": 2890000,
-      "address": "קרית ספיר",
-      "rooms": 5.0,
-      "floor": "קומה 1",
-      "area_sqm": 151,
-      "description": "אמרלד נכסים - EMERALD REAL ESTATE ₪ 2,890,000 קרית ספיר דירה, קרית ספיר, כפר סבא 5 חדרים • קומה 1 • 151 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202507/06/2_5/o/y2_1_EI0bHEF5gQ_20250706.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/phktza55",
-      "price_ils": 2550000,
-      "address": "פועלים א",
-      "rooms": 5.0,
-      "floor": "קומה 3",
-      "area_sqm": 148,
-      "description": "שחר נכסים ₪ 2,550,000 פועלים א דירה, פועלים א, כפר סבא 5 חדרים • קומה 3 • 148 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202610/26/2_5/o/y2_8pa_010983_20261026183329.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/4ysl63h7",
-      "price_ils": 2790000,
-      "address": "גאולה 32",
-      "rooms": 5.0,
-      "floor": "קומה 3",
-      "area_sqm": 146,
-      "description": "בלעדי מידטאון שיווק נדל\"ן ₪ 2,790,000 גאולה 32 דירה, ארלוזורוב, כפר סבא 5 חדרים • קומה 3 • 146 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202612/18/2_5/o/y2_1pa_010107_20261218093815.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/bs1cvlpm",
-      "price_ils": 2590000,
-      "address": "העמק 32",
-      "rooms": 5.0,
-      "floor": "קומה 3",
-      "area_sqm": 125,
-      "description": "טלי בן דוד-תיווך ושיווק נכסים ₪ 2,590,000 העמק 32 דירה, מרכז, כפר סבא 5 חדרים • קומה 3 • 125 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202612/13/2_5/o/y2_1pa_010709_20261213152316.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/3l1vw9mc",
-      "price_ils": 2890000,
-      "address": "דירה",
-      "rooms": 5.0,
-      "floor": "קומה 1",
-      "area_sqm": 124,
-      "description": "אמרלד נכסים - EMERALD REAL ESTATE ₪ 2,890,000 דירה דירה, כפר סבא 5 חדרים • קומה 1 • 124 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202607/07/2_5/o/y2_1pa_010723_20260707170311.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/acl87xya",
-      "price_ils": 2990000,
-      "address": "מרכז",
-      "rooms": 5.0,
-      "floor": "קומה 3",
-      "area_sqm": 130,
-      "description": "שחר נכסים ₪ 2,990,000 מרכז דירה, מרכז, כפר סבא 5 חדרים • קומה 3 • 130 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202606/01/2_5/o/y2_8_tvemkEuqRd_20260601.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/ugnpl8h0",
-      "price_ils": 2990000,
-      "address": "מרכז",
-      "rooms": 5.0,
-      "floor": "קומה 3",
-      "area_sqm": 130,
-      "description": "שחר נכסים ₪ 2,990,000 מרכז דירה, מרכז, כפר סבא 5 חדרים • קומה 3 • 130 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202605/26/2_5/o/y2_6_NCkRkSfClw_20260526.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/zn2zw06f",
-      "price_ils": 2990000,
-      "address": "ראשונים",
-      "rooms": 5.0,
-      "floor": "קומה 3",
-      "area_sqm": 130,
-      "description": "שחר נכסים ₪ 2,990,000 ראשונים דירה, ראשונים, כפר סבא 5 חדרים • קומה 3 • 130 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202602/16/2_5/o/y2_6_997327_20260216.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/09ex34f9",
-      "price_ils": 2730000,
-      "address": "כיסופים",
-      "rooms": 5.0,
-      "floor": "קומה 3",
-      "area_sqm": 104,
-      "description": "קבוצת כהן ₪ 2,730,000 כיסופים דירה, כיסופים, כפר סבא 5 חדרים • קומה 3 • 104 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202511/30/2_5/o/y2_10_XyZJIDHYuk_20251130.jpg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/bqskxt7d",
-      "price_ils": 2740000,
-      "address": "ברנר 12",
-      "rooms": 5.0,
-      "floor": "קומה 1",
-      "area_sqm": 129,
-      "description": "אבי אבו יועץ נדלן כ\"ס ₪ 2,740,000 ברנר 12 דירה, פועלים ב, כפר סבא 5 חדרים • קומה 1 • 129 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202601/27/2_5/o/y2_1_999637_20260127.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/wqlguc2m",
-      "price_ils": 2600000,
-      "address": "הרצל",
-      "rooms": 5.0,
-      "floor": "קומה 1",
-      "area_sqm": 147,
-      "description": "טלי בן דוד-תיווך ושיווק נכסים ₪ 2,600,000 הרצל דירה, מרכז, כפר סבא 5 חדרים • קומה 1 • 147 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202601/14/2_5/o/y2_1_bqfZVXBia0_20260114.png"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/qytp5swm",
-      "price_ils": 2590000,
-      "address": "דירה",
-      "rooms": 5.0,
-      "floor": "קומה 2",
-      "area_sqm": 125,
-      "description": "נכסי הכפר - בית ממכר נכסים ₪ 2,590,000 דירה דירה, כפר סבא 5 חדרים • קומה 2 • 125 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202609/07/2_5/o/y2_1_c3GejIYWl5_20260907.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/9zxtko84",
-      "price_ils": 2850000,
-      "address": "נורית 1",
-      "rooms": 5.0,
-      "floor": "קומה 2",
-      "area_sqm": 152,
-      "description": "ירד ב-100,000 ₪ אבי סופר ₪ 2,850,000 נורית 1 דופלקס, מעוז, כפר סבא 5 חדרים • קומה 2 • 152 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202607/09/2_5/o/y2_1pa_010706_20260709100909.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/whp5tr3w",
-      "price_ils": 2890000,
-      "address": "פועלים א",
-      "rooms": 5.0,
-      "floor": "קומה 7",
-      "area_sqm": 133,
-      "description": "שחר נכסים ₪ 2,890,000 פועלים א דירה, פועלים א, כפר סבא 5 חדרים • קומה 7 • 133 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202604/30/2_5/o/y2_2_HCiIPKr4xl_20260430.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/rufkjchs",
-      "price_ils": 2950000,
-      "address": "סמטת הדרור 4",
-      "rooms": 5.0,
-      "floor": "קומה 5",
-      "area_sqm": 135,
-      "description": "אבי סופר ₪ 2,950,000 סמטת הדרור 4 דירה, ארלוזורוב, כפר סבא 5 חדרים • קומה 5 • 135 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202612/08/2_5/o/y2_1pa_010965_20261208115938.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/nenlq4d8",
-      "price_ils": 2690000,
-      "address": "אהרונוביץ' 11",
-      "rooms": 5.0,
-      "floor": "קומה 2",
-      "area_sqm": 133,
-      "description": "איריס גבריאל-תיווך ושיווק נדל\"ן ₪ 2,690,000 אהרונוביץ' 11 דירה, פועלים א, כפר סבא 5 חדרים • קומה 2 • 133 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/03/2_5/o/y2_4pa_010278_20261103140742.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/6r0fw0z3",
-      "price_ils": 2980000,
-      "address": "ויצמן",
-      "rooms": 5.0,
-      "floor": "קומה 3",
-      "area_sqm": 136,
-      "description": "מנגו נדל\"ן ₪ 2,980,000 ויצמן דירה, מרכז, כפר סבא 5 חדרים • קומה 3 • 136 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202606/30/2_5/o/y2_1pa_010872_20260630164313.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/vt6sf24d",
-      "price_ils": 2690000,
-      "address": "ברל כצנלסון",
-      "rooms": 5.0,
-      "floor": "קומה 4",
-      "area_sqm": 120,
-      "description": "בלעדי בן גל בוטיק נדלן ₪ 2,690,000 ברל כצנלסון דירה, מעוז, כפר סבא 5 חדרים • קומה 4 • 120 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202610/11/2_5/o/y2_1pa_010224_20261011200614.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/qyei3azi",
-      "price_ils": 2550000,
-      "address": "מרכז",
-      "rooms": 5.0,
-      "floor": "קומה 3",
-      "area_sqm": 148,
-      "description": "בלעדי שחר נכסים ₪ 2,550,000 מרכז דירה, מרכז, כפר סבא 5 חדרים • קומה 3 • 148 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202610/05/2_5/o/y2_4_RU6kutn5_l_20261005.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/mvwoas8j",
-      "price_ils": 2650000,
-      "address": "קרית ספיר",
-      "rooms": 5.0,
-      "floor": "קומה 2",
-      "area_sqm": 126,
-      "description": "אמרלד נכסים - EMERALD REAL ESTATE ₪ 2,650,000 קרית ספיר דירה, קרית ספיר, כפר סבא 5 חדרים • קומה 2 • 126 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202507/01/2_5/o/y2_1pa_010329_20250701171431.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/7j7rk0qq",
-      "price_ils": 2850000,
-      "address": "בילינסון",
-      "rooms": 5.0,
-      "floor": "קומה 2",
-      "area_sqm": 150,
-      "description": "נכסי הכפר - בית ממכר נכסים ₪ 2,850,000 בילינסון דירה, פועלים ב, כפר סבא 5 חדרים • קומה 2 • 150 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202610/19/2_5/o/y2_1pa_010755_20261019142831.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/yt069561",
-      "price_ils": 2650000,
-      "address": "שדרות ששת הימים 51",
-      "rooms": 5.0,
-      "floor": "קומה 3",
-      "area_sqm": 134,
-      "description": "בלעדי קשת נדל\"ן ₪ 2,650,000 שדרות ששת הימים 51 דירה, הפרחים, כפר סבא 5 חדרים • קומה 3 • 134 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/16/2_5/o/y2_1pa_010486_20261116122900.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/g33rr7ec",
-      "price_ils": 2900000,
-      "address": "דירה",
-      "rooms": 5.0,
-      "floor": "קומה 3",
-      "area_sqm": 150,
-      "description": "גלילאו נכסים ₪ 2,900,000 דירה דירה, כפר סבא 5 חדרים • קומה 3 • 150 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202511/03/2_5/o/y2_1pa_010322_20251103102835.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/mik9x32j",
-      "price_ils": 2690000,
-      "address": "דב הוז",
-      "rooms": 5.0,
-      "floor": "קומה 4",
-      "area_sqm": 120,
-      "description": "בן גל בוטיק נדלן ₪ 2,690,000 דב הוז דירה, מעוז, כפר סבא 5 חדרים • קומה 4 • 120 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202611/03/2_5/o/y2_8pa_010626_20261103152145.jpeg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/xw2guhwv",
-      "price_ils": 2770000,
-      "address": "שדרות ששת הימים 2",
-      "rooms": 6.0,
-      "floor": "קומה 3",
-      "area_sqm": 160,
-      "description": "תכלת - בתים ואנשים ₪ 2,770,000 שדרות ששת הימים 2 דירה, מרכז, כפר סבא 6 חדרים • קומה 3 • 160 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202605/11/2_5/o/y2_5_v4ZKpRqUZR_20260511.jpg"
-      ]
-    },
-    {
-      "url": "https://www.yad2.co.il/realestate/item/center-and-sharon/666l4lci",
-      "price_ils": 2790000,
-      "address": "סמטת אביבים",
-      "rooms": 5.0,
-      "floor": "קומה 2",
-      "area_sqm": 130,
-      "description": "גלילאו נכסים ₪ 2,790,000 סמטת אביבים דירה, כפר סבא 5 חדרים • קומה 2 • 130 מ״ר",
-      "images": [
-        "https://img.yad2.co.il/Pic/202607/21/2_5/o/y2_1pa_992669_20260721111830.jpeg"
+        "https://img.yad2.co.il/Pic/202608/23/2_5/o/y2_1pa_010513_20260823153417.jpeg"
       ]
     }
   ]
