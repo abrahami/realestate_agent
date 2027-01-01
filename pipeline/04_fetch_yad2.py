@@ -9,12 +9,12 @@ from urllib.parse import parse_qsl, urlencode, urldefrag, urljoin, urlsplit, url
 from prefect import flow, task
 from prefect.logging import get_run_logger
 from playwright.sync_api import sync_playwright
-from yad2_options import PROPERTY_CONDITIONS, PROPERTY_FEATURES, PROPERTY_TYPES
+from config.yad2_options import PROPERTY_CONDITIONS, PROPERTY_FEATURES, PROPERTY_TYPES
 
 
 LISTING_LINK_SELECTOR = 'a[href*="/realestate/item/"]'
 NEXT_PAGE_SELECTOR = 'a[aria-label="עמוד הבא"]'
-PROJECT_DIR = Path(__file__).resolve().parent
+PROJECT_DIR = Path(__file__).resolve().parents[1]
 
 
 def _clean_lines(text: str) -> list[str]:

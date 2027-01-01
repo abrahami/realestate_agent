@@ -4,8 +4,8 @@ from typing import Any
 from prefect import flow
 
 
-input_validation = import_module("03_input_validation")
-fetch_yad2 = import_module("04_fetch_yad2")
+input_validation = import_module("pipeline.03_input_validation")
+fetch_yad2 = import_module("pipeline.04_fetch_yad2")
 
 
 @flow(name="realestate-main")

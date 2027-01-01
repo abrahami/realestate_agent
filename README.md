@@ -3,19 +3,19 @@ A project to create an agent that crawls real-estate ads, record them and update
 
 ## Fetch Yad2 listings
 
-Set the search filters in `yad2_config.json`, then run the main flow from the project
+Set the search filters in `config/yad2_config.json`, then run the main flow from the project
 directory:
 
 ```powershell
 python main.py
 ```
 
-`03_input_validation.py` checks JSON fields and types, then uses Yad2's location suggestions
-to resolve the configured city/neighborhood. It does not fetch listing pages. The
-main flow runs the validation flow first and starts `04_fetch_yad2.py` only if validation
-passes. Run `python 03_input_validation.py` separately when you want to test the
-config/location without fetching listings. `04_fetch_yad2.py` contains the fetch subflow
-and is invoked by `main.py`.
+`pipeline/03_input_validation.py` checks JSON fields and types, then uses Yad2's location
+suggestions to resolve the configured city/neighborhood. It does not fetch listing pages.
+The main flow runs validation first and starts `pipeline/04_fetch_yad2.py` only if
+validation passes. Run `python -m pipeline.03_input_validation` separately when you want
+to test the config/location without fetching listings. The numbered scripts are in
+`pipeline/`; the Yad2 config and option mappings are in `config/`.
 
 The flow reads its search filters, page limit, browser mode, and output file from the JSON
 config. `location` must use Hebrew and can be a city or a comma-separated city and

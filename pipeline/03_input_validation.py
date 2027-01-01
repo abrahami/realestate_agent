@@ -8,12 +8,12 @@ from prefect import flow, task
 from prefect.logging import get_run_logger
 from playwright.sync_api import TimeoutError as PlaywrightTimeoutError
 from playwright.sync_api import sync_playwright
-from yad2_options import PROPERTY_CONDITIONS, PROPERTY_FEATURES, PROPERTY_TYPES
+from config.yad2_options import PROPERTY_CONDITIONS, PROPERTY_FEATURES, PROPERTY_TYPES
 
 
 YAD2_FOR_SALE_URL = "https://www.yad2.co.il/realestate/forsale"
 ROOM_CHOICES = (1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6)
-CONFIG_FILE = Path(__file__).resolve().with_name("yad2_config.json")
+CONFIG_FILE = Path(__file__).resolve().parents[1] / "config" / "yad2_config.json"
 
 CONFIG_DEFAULTS: dict[str, Any] = {
     "min_rooms": None,
